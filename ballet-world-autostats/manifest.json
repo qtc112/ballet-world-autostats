@@ -1,0 +1,43 @@
+{
+    "name": "Ballet World Auto-Stats",
+    "version": "1.0.0",
+    "description": "芭蕾舞世界数值自动化系统 - 实现动态数值变化和阶段反应",
+    "author": "BalletWorld Team",
+    "homepage": "https://github.com/ballet-world/autostats",
+    "license": "MIT",
+    "entry": "main.js",
+    "requires": ["SillyTavern>=1.10.0"],
+    "tags": ["角色扮演", "数值系统", "自动化", "芭蕾舞"],
+    "build": {
+        "target": "SillyTavern",
+        "platform": "web"
+    },
+    "settings": {
+        "enableAutoDetection": {
+            "type": "boolean",
+            "default": true,
+            "description": "启用自动事件检测"
+        },
+        "showStatusBar": {
+            "type": "boolean", 
+            "default": true,
+            "description": "显示悬浮状态栏"
+        },
+        "autoUpdateAI": {
+            "type": "boolean",
+            "default": true,
+            "description": "自动更新AI提示"
+        },
+        "notifyChanges": {
+            "type": "boolean",
+            "default": true,
+            "description": "数值变化时显示通知"
+        },
+        "diceMode": {
+            "type": "select",
+            "default": "random",
+            "options": ["random", "fixed", "manual"],
+            "description": "骰子模式"
+        }
+    }
+}

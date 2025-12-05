@@ -1,0 +1,101 @@
+/* 芭蕾舞世界状态栏样式 */
+
+.ballet-status-container {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-item {
+    transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    padding: 5px;
+    margin-left: -5px;
+    margin-right: -5px;
+}
+
+.stat-change .stat-bar {
+    animation: pulseBar 0.5s ease-in-out;
+}
+
+@keyframes pulseBar {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 107, 157, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 6px rgba(255, 107, 157, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 107, 157, 0);
+    }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .ballet-status-container {
+        width: 250px !important;
+        right: 10px !important;
+        top: 10px !important;
+        font-size: 11px !important;
+    }
+    
+    .ballet-plugin-panel {
+        width: 250px !important;
+        right: 10px !important;
+        bottom: 10px !important;
+    }
+}
+
+/* 暗色主题 */
+.theme-dark .ballet-status-container {
+    background: rgba(30, 30, 30, 0.95) !important;
+    border-color: #444 !important;
+}
+
+.theme-light .ballet-status-container {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-color: #ddd !important;
+    color: #333 !important;
+}
+
+.theme-light .stat-item:hover {
+    background: rgba(0, 0, 0, 0.05) !important;
+}
+
+/* 打印样式 */
+@media print {
+    .ballet-status-container,
+    .ballet-plugin-panel {
+        display: none !important;
+    }
+}
+
+/* 无障碍支持 */
+.ballet-status-container:focus-visible {
+    outline: 2px solid #ff6b9d;
+    outline-offset: 2px;
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+    .ballet-status-container {
+        border: 2px solid #fff !important;
+    }
+    
+    .stat-bar {
+        border: 1px solid #fff !important;
+    }
+}

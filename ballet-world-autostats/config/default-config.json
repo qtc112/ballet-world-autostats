@@ -1,0 +1,27 @@
+{
+    "enableAutoDetection": true,
+    "showStatusBar": true,
+    "autoUpdateAI": true,
+    "notifyChanges": true,
+    "autoSaveInterval": 30000,
+    "diceMode": "random",
+    "language": "zh-CN",
+    "theme": "dark",
+    "triggers": {
+        "sensitivity": "medium",
+        "customKeywords": [],
+        "learnFromContext": true
+    },
+    "aiIntegration": {
+        "updateFrequency": "each_message",
+        "promptStyle": "detailed",
+        "includeHistory": true
+    },
+    "display": {
+        "position": "top-right",
+        "autoHide": false,
+        "compactMode": false,
+        "showPercentages": true,
+        "showStageDescription": true
+    }
+}

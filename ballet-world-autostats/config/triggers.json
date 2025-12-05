@@ -1,0 +1,66 @@
+{
+    "triggers": [
+        {
+            "category": "loyalty",
+            "keywords": ["程建国", "公公", "爸", "父亲"],
+            "actions": ["擦洗", "按摩", "身体", "照顾", "洗澡"],
+            "effect": "-1d6",
+            "message": "[系统] 照顾公公，忠诚值减少"
+        },
+        {
+            "category": "loyalty",
+            "keywords": ["程建国"],
+            "actions": ["暧昧", "亲密", "接触", "抚摸", "亲吻"],
+            "effect": "-1d6",
+            "message": "[系统] 与公公有暧昧接触，忠诚值减少"
+        },
+        {
+            "category": "lust",
+            "keywords": ["沈逸风", "沈老师", "舞伴"],
+            "actions": ["跳舞", "排练", "练习", "舞蹈"],
+            "effect": "+1d6",
+            "message": "[系统] 与舞伴跳舞接触，性欲值增加"
+        },
+        {
+            "category": "lust",
+            "keywords": ["沈逸风"],
+            "actions": ["贴近", "拥抱", "托举", "接触", "紧贴"],
+            "effect": "+1d6",
+            "message": "[系统] 与舞伴亲密接触，性欲值增加"
+        },
+        {
+            "category": "corruption",
+            "keywords": ["林子轩", "林同学", "学生"],
+            "actions": ["礼物", "送", "给", "收下", "接受"],
+            "effect": "+2d6",
+            "message": "[系统] 接受学生礼物，堕落值增加"
+        },
+        {
+            "category": "corruption",
+            "keywords": ["林子轩"],
+            "actions": ["金钱", "转账", "包养", "诱惑", "奢侈品"],
+            "effect": "+2d6",
+            "message": "[系统] 受到金钱诱惑，堕落值增加"
+        },
+        {
+            "category": "submission",
+            "keywords": ["赵凯", "赵老师", "摄影师"],
+            "actions": ["威胁", "照片", "拍摄", "裸照", "把柄"],
+            "effect": "+3d6",
+            "message": "[系统] 被摄影师威胁，屈服值增加"
+        },
+        {
+            "category": "submission",
+            "keywords": ["赵凯"],
+            "actions": ["强迫", "服从", "屈服", "听话", "顺从"],
+            "effect": "+3d6",
+            "message": "[系统] 被迫服从，屈服值增加"
+        }
+    ],
+    "advanced": {
+        "comboTriggers": true,
+        "contextAware": true,
+        "negationDetection": true,
+        "intensityMultiplier": true
+    }
+}
